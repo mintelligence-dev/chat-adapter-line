@@ -1,0 +1,59 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512586655,
+      "webhookEventId": "01M4F7HACZT6VZWV4EDVN3D172",
+      "type": "message",
+      "replyToken": "7044b8f8b03c90eb748e1dccda14d679",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "508158508008981554",
+        "type": "image",
+        "quoteToken": "qkuSw2DpVzw...",
+        "contentProvider": {
+          "type": "line"
+        },
+        "imageSet": {
+          "id": "2763B48E9C3A36469D74E3676304B99E5E3F1C4BD9648E1F6090AA418F27CA39",
+          "index": 1,
+          "total": 2
+        }
+      }
+    },
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512587067,
+      "webhookEventId": "01M4F7HASV6KCXT9CM5RBRGJK2",
+      "type": "message",
+      "replyToken": "483b97f5deab7b363c618542b228143d",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "512672195900509131",
+        "type": "image",
+        "quoteToken": "qnrXiXZbxdw...",
+        "contentProvider": {
+          "type": "line"
+        },
+        "imageSet": {
+          "id": "2763B48E9C3A36469D74E3676304B99E5E3F1C4BD9648E1F6090AA418F27CA39",
+          "index": 2,
+          "total": 2
+        }
+      }
+    }
+  ]
+}

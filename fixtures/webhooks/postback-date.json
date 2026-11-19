@@ -1,0 +1,25 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791513170641,
+      "webhookEventId": "01M4F834PHAHER6P598FH8K14S",
+      "type": "postback",
+      "replyToken": "7b84ecfad2f55fea6b6e890f039ebf27",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "postback": {
+        "data": "action=book&step=date",
+        "params": {
+          "date": "2026-10-20"
+        }
+      }
+    }
+  ]
+}

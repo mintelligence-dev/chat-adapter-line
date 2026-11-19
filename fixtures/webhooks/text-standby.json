@@ -1,0 +1,24 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "standby",
+      "timestamp": 1791512878648,
+      "webhookEventId": "01M4F7T7HR4A396G8R1Y8NN26M",
+      "type": "message",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "589341580128116896",
+        "type": "text",
+        "quoteToken": "qrBPFP1ENJu...",
+        "text": "ขอคุยกับเจ้าหน้าที่ครับ"
+      }
+    }
+  ]
+}

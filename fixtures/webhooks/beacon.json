@@ -1,0 +1,24 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791513559965,
+      "webhookEventId": "01M4F8F0WXBVBYVNNZ0M2PNB58",
+      "type": "beacon",
+      "replyToken": "f3767f63077d35f352e0d904aff60fc9",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "beacon": {
+        "hwid": "d41d8cd98f",
+        "type": "enter",
+        "dm": "1a2b3c4d5e"
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+---
+title: LINE (M Intelligence)
+description: LINE Messaging API adapter for Chat SDK with every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media in both directions, quote replies, and read receipts.
+packageName: "@m-intelligence/chat-adapter-line"
+slug: m-intelligence-line
+type: platform
+tagline: Production LINE adapter for Chat SDK — reply-token-first delivery that survives serverless, Flex rendering for cards and AI answers, and every LINE event mapped to Chat SDK hooks.
+logo: line
+beta: true
+features:
+  postMessage: yes
+  editMessage: no
+  deleteMessage: no
+  fileUploads:
+    status: partial
+    label: Via uploadFile hook (LINE takes HTTPS URLs)
+  streaming:
+    status: partial
+    label: Buffered, sent once
+  scheduledMessages: no
+  cardFormat:
+    status: yes
+    label: LINE Flex Messages
+  buttons:
+    status: yes
+    label: Flex postback actions
+  linkButtons: yes
+  selectMenus:
+    status: partial
+    label: Quick replies
+  tables:
+    status: yes
+    label: Flex grids
+  fields:
+    status: yes
+    label: Two-column rows
+  imagesInCards: yes
+  modals: no
+  slashCommands: no
+  mentions: yes
+  addReactions: no
+  removeReactions: no
+  typingIndicator:
+    status: partial
+    label: DMs only, kept alive until the reply
+  messageUpdatedEvents:
+    status: partial
+    label: Group chats (LINE limitation)
+  messageDeletedEvents:
+    status: yes
+    label: Unsend
+  directMessages: yes
+  ephemeralMessages: no
+  userLookup: yes
+  customApiEndpoint: yes
+  fetchMessages:
+    status: partial
+    label: Persisted by Chat SDK
+  fetchSingleMessage: no
+  fetchThreadInfo: yes
+  fetchChannelMessages: no
+  listThreads: no
+  fetchChannelInfo:
+    status: yes
+    label: Group name and member count
+  postChannelMessage: yes
+---
+
+## Install
+
+<PackageInstall package="@m-intelligence/chat-adapter-line chat @chat-adapter/state-redis" />
+
+## Quick start
+
+```typescript title="lib/bot.ts" lineNumbers
+import { Chat } from "chat";
+import { createRedisState } from "@chat-adapter/state-redis";
+import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+
+export const bot = new Chat({
+  userName: "mybot",
+  state: createRedisState({ url: process.env.REDIS_URL }),
+  adapters: {
+    line: createLineAdapter(),
+  },
+});
+
+bot.onDirectMessage(async (thread, message) => {
+  await thread.startTyping();
+  await thread.post({ markdown: `Hi ${message.author.fullName}!` });
+});
+```
+
+When called with no arguments, `createLineAdapter()` reads `LINE_CHANNEL_ACCESS_TOKEN` and `LINE_CHANNEL_SECRET` from the environment.
+
+## LINE channel setup
+
+1. Create a provider and a Messaging API channel in the [LINE Developers Console](https://developers.line.biz/console/).
+2. Issue a channel access token and copy the channel secret.
+3. Set the webhook URL to a public HTTPS endpoint such as `https://your-domain.com/api/webhooks/line`, and turn on **Use webhook**.
+4. Turn off **Auto-reply messages** and **Greeting messages** in the LINE Official Account Manager if the bot should answer on its own.
+
+## Configuration
+
+<TypeTable
+  type={{
+    channelAccessToken: {
+      type: "string",
+      description: "Channel access token. Falls back to `LINE_CHANNEL_ACCESS_TOKEN`.",
+    },
+    getChannelAccessToken: {
+      type: "() => string | Promise<string>",
+      description: "Token provider for rotating or short-lived tokens. Wins over `channelAccessToken`.",
+    },
+    channelSecret: {
+      type: "string",
+      description: "Channel secret used to verify `x-line-signature`. Falls back to `LINE_CHANNEL_SECRET`.",
+    },
+    markdownRendering: {
+      type: '"auto" | "flex" | "text"',
+      default: '"auto"',
+      description: "Render Markdown with tables, code, or headings as Flex bubbles.",
+    },
+    uploadFile: {
+      type: "(file: FileUpload) => Promise<string | { url: string; previewUrl?: string }>",
+      description: "Hosts outbound binaries so `files` can be sent as image, video, or audio messages.",
+    },
+    resolveProfiles: {
+      type: "boolean",
+      default: "true",
+      description: "Resolve author display names, cached in the state adapter.",
+    },
+    loadingSeconds: {
+      type: "number",
+      default: "20",
+      description: "Loading-indicator duration per request (5–60).",
+    },
+    sender: {
+      type: "{ name?: string; iconUrl?: string }",
+      description: "Default display name and icon on outbound messages.",
+    },
+    pushRetries: {
+      type: "number",
+      default: "2",
+      description: "Retries for pushes that hit a 5xx or network error. Retries reuse the `X-Line-Retry-Key`, so nothing is delivered twice.",
+    },
+  }}
+/>
+
+## Webhook setup
+
+```typescript title="app/api/webhooks/line/route.ts" lineNumbers
+import { after } from "next/server";
+import { bot } from "@/lib/bot";
+
+export async function POST(request: Request): Promise<Response> {
+  return bot.webhooks.line(request, {
+    waitUntil: (task) => after(() => task),
+  });
+}
+```
+
+The adapter verifies `x-line-signature` against the raw body, answers bad signatures with `401`, and acknowledges valid webhooks immediately; handlers run through `waitUntil`.
+
+## Delivery
+
+Replies use the webhook's reply token, which is free; pushes are metered. The token is kept in the state adapter and claimed atomically, so a reply sent from another serverless invocation still uses it. Pushes carry an `X-Line-Retry-Key` and are retried on 5xx or network errors; LINE's `409` counts as success, so retries never duplicate a message.
+
+## Events
+
+| LINE event | Chat SDK |
+| --- | --- |
+| `message` | message handlers |
+| `messageEdited` | `onMessageUpdated` (newest edit wins) |
+| `unsend` | `onMessageDeleted` |
+| `postback` | `onAction` |
+| `follow`, `join` | `onInstalled` |
+| `unfollow`, `leave` | `onUninstalled` |
+| `memberJoined` | `onMemberJoinedChannel` |
+| all event types | `adapter.onLineEvent(type, handler)` |
+
+Redelivered events are deduplicated by `webhookEventId`, so a redelivery is processed only when the first attempt never ran.
+
+## Thread IDs
+
+```text
+line:{botUserId}:{sourceType}:{sourceId}
+```
+
+`sourceType` is `user`, `group`, or `room`. `isDM()` is true only for `user`.
+
+## Feature support
+
+<FeatureSupport />

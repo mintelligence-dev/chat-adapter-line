@@ -1,0 +1,33 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HTEXTEMOJI0000000000001",
+      "type": "message",
+      "replyToken": "4f3779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262534",
+        "type": "text",
+        "text": "$ ขอบคุณครับ",
+        "quoteToken": "q7Plxr4AgKd...",
+        "emojis": [
+          {
+            "index": 0,
+            "length": 1,
+            "productId": "5ac1bfd5040ab15980c9b435",
+            "emojiId": "001"
+          }
+        ]
+      }
+    }
+  ]
+}
