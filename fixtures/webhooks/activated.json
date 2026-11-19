@@ -1,0 +1,21 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791514338613,
+      "webhookEventId": "01M4F96S9NC50Q0DCY7A665S2M",
+      "type": "activated",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "chatControl": {
+        "expireAt": 1791517938613
+      }
+    }
+  ]
+}

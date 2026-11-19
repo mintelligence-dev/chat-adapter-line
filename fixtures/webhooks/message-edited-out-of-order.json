@@ -1,0 +1,47 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791513073310,
+      "webhookEventId": "01M4F805MY5NT3YZ0YA16QR837",
+      "type": "messageEdited",
+      "replyToken": "fe54d81c7b4c21a01c3b8089ab7fba0f",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111",
+        "userId": "U3c8f1b2a9d4e6f708192a3b4c5d6e7f8"
+      },
+      "message": {
+        "id": "529842751598561188",
+        "type": "text",
+        "quoteToken": "q0qKmTnloFs...",
+        "text": "ราคา 1,290 บาท (แก้ครั้งที่ 2)"
+      }
+    },
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791513028310,
+      "webhookEventId": "01M4F7YSPP61RXHZS6DBZD88JS",
+      "type": "messageEdited",
+      "replyToken": "2c770c446f9698813effde336e03c33f",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111",
+        "userId": "U3c8f1b2a9d4e6f708192a3b4c5d6e7f8"
+      },
+      "message": {
+        "id": "529842751598561188",
+        "type": "text",
+        "quoteToken": "qHZBvwqND3X...",
+        "text": "ราคา 1,190 บาท (แก้ครั้งที่ 1)"
+      }
+    }
+  ]
+}

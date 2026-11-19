@@ -1,0 +1,14 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791514630606,
+      "webhookEventId": "01M4F9FPEESCQPEZDJ8PNRHEZX",
+      "type": "botResumed"
+    }
+  ]
+}

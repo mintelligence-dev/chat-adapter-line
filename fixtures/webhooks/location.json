@@ -1,0 +1,27 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HLOCATION000000000000001",
+      "type": "message",
+      "replyToken": "af3779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262544",
+        "type": "location",
+        "title": "M Intelligence",
+        "address": "Bangkok, Thailand",
+        "latitude": 13.7563,
+        "longitude": 100.5018
+      }
+    }
+  ]
+}

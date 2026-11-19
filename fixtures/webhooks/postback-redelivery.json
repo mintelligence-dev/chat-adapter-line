@@ -1,0 +1,22 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": true
+      },
+      "mode": "active",
+      "timestamp": 1791513462634,
+      "webhookEventId": "01M4F8C1VAXC1QZEXVYE4GY35H",
+      "type": "postback",
+      "replyToken": "a5665a87140355d499e95b930ae2dbf0",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "postback": {
+        "data": "action=confirm-order&orderId=8841"
+      }
+    }
+  ]
+}

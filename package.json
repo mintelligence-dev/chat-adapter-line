@@ -1,0 +1,78 @@
+{
+  "name": "@m-intelligence/chat-adapter-line",
+  "version": "0.2.0",
+  "description": "LINE adapter for Chat SDK — every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media, quote replies, and read receipts",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "check": "ultracite check",
+    "fix": "ultracite fix",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "@chat-adapter/shared": "^4.41.1"
+  },
+  "peerDependencies": {
+    "chat": ">=4.41.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.15",
+    "@chat-adapter/state-memory": "^4.41.1",
+    "@chat-adapter/tests": "^4.41.1",
+    "@types/node": "^22.10.2",
+    "@vitest/coverage-v8": "^4.1.11",
+    "chat": "^4.41.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "ultracite": "^7.2.4",
+    "vitest": "^4.0.18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NattawutTanthai/chat-adapter-line.git"
+  },
+  "homepage": "https://github.com/NattawutTanthai/chat-adapter-line#readme",
+  "bugs": {
+    "url": "https://github.com/NattawutTanthai/chat-adapter-line/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "chat",
+    "chat-sdk",
+    "chatbot",
+    "line",
+    "line-messaging-api",
+    "bot",
+    "adapter",
+    "messaging",
+    "ai-agent",
+    "vercel",
+    "line-official-account",
+    "flex-message",
+    "ai-sdk"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,22 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791513754627,
+      "webhookEventId": "01M4F8MZ03JRCEJ9KH3XJ6Z7KH",
+      "type": "accountLink",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "link": {
+        "result": "failed",
+        "nonce": "Hd3fK8sQ0yUe6jNa5wPm2B"
+      }
+    }
+  ]
+}
