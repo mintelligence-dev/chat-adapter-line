@@ -1,6 +1,6 @@
 {
   "name": "@m-intelligence/chat-adapter-line",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "LINE adapter for Chat SDK — every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media, quote replies, and read receipts",
   "type": "module",
   "engines": {
@@ -28,7 +28,8 @@
     "check": "ultracite check",
     "fix": "ultracite fix",
     "clean": "rm -rf dist",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run check && npm run typecheck && npm test"
   },
   "dependencies": {
     "@chat-adapter/shared": "^4.45.0"
