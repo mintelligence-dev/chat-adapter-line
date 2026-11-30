@@ -1,0 +1,29 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512489324,
+      "webhookEventId": "01M4F7EBBCA2W9TSKGE1F0E05W",
+      "type": "message",
+      "replyToken": "c341bf5a144bee68303947fcef0c1ee7",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "580177981743589223",
+        "type": "video",
+        "quoteToken": "qjYhdRw5Vrg...",
+        "duration": 15360,
+        "contentProvider": {
+          "type": "line"
+        },
+        "markAsReadToken": "mrlfaixxvz..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HIMAGE00000000000000001",
+      "type": "message",
+      "replyToken": "6f3779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262540",
+        "type": "image",
+        "contentProvider": {
+          "type": "line"
+        },
+        "imageSet": {
+          "id": "E005D41A7288F41B65593ED38FF6E9834B046AB36A37921A56BC236F13A91855",
+          "index": 1,
+          "total": 2
+        }
+      }
+    }
+  ]
+}
