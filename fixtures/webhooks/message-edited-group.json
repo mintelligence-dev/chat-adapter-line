@@ -1,0 +1,26 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512975979,
+      "webhookEventId": "01M4F7X6KB16JFX4PKQ8J42W85",
+      "type": "messageEdited",
+      "replyToken": "b503a6197188165bef2d9bfd72d9584c",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "585471362734979300",
+        "type": "text",
+        "quoteToken": "qvzltCIN31K...",
+        "text": "ประชุมเลื่อนเป็น 14:00 นะครับ"
+      }
+    }
+  ]
+}

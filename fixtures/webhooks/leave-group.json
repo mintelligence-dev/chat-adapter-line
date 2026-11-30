@@ -1,0 +1,18 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512294662,
+      "webhookEventId": "01M4F78D86PQ5JBM10RN6CJ578",
+      "type": "leave",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512781317,
+      "webhookEventId": "01M4F7Q8G5ST7SXHWWZK4Q6A1S",
+      "type": "message",
+      "replyToken": "d7392c339def3a036411e27568bd31a8",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "532020455804550310",
+        "type": "text",
+        "quoteToken": "q0EAJvMTBsK...",
+        "text": "@All @Somchai @M-Intel Bot ประชุมสรุปงาน 10 โมงนะครับ",
+        "mention": {
+          "mentionees": [
+            {
+              "index": 0,
+              "length": 4,
+              "type": "all"
+            },
+            {
+              "index": 5,
+              "length": 8,
+              "type": "user"
+            },
+            {
+              "index": 14,
+              "length": 12,
+              "type": "user",
+              "userId": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+              "isSelf": true
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

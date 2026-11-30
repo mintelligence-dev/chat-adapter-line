@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "extends": ["ultracite/biome/core"],
+  "linter": {
+    "rules": {
+      "suspicious": {
+        "noEmptyBlockStatements": "off",
+        "useAwait": "off",
+        "noSkippedTests": "off"
+      },
+      "complexity": {
+        "noExcessiveCognitiveComplexity": "off"
+      },
+      "performance": {
+        "noBarrelFile": "off"
+      },
+      "style": {
+        "useNumericSeparators": "off"
+      }
+    }
+  },
+  "files": {
+    "includes": ["**/*", "!dist", "!coverage", "!.sf", "!fixtures/**/*.json"]
+  }
+}

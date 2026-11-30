@@ -1,0 +1,46 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HBATCH0000000000000001",
+      "type": "message",
+      "replyToken": "133779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "user",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262550",
+        "type": "text",
+        "text": "first",
+        "quoteToken": "qaPlxr4AgKd..."
+      }
+    },
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HBATCH0000000000000002",
+      "type": "message",
+      "replyToken": "143779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262551",
+        "type": "text",
+        "text": "second",
+        "quoteToken": "qbPlxr4AgKd..."
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1735689600000,
+      "webhookEventId": "01HTEXTROOM00000000000001",
+      "type": "message",
+      "replyToken": "3f3779fba3b349968c5d07db31eab56f",
+      "source": {
+        "type": "room",
+        "roomId": "Ra8dbf4673c4c812cd491258f1b1b1111",
+        "userId": "U80696558e1aa831182e6f5fa1b1b1111"
+      },
+      "message": {
+        "id": "468789577898262533",
+        "type": "text",
+        "text": "hello from a room",
+        "quoteToken": "q6Plxr4AgKd..."
+      }
+    }
+  ]
+}

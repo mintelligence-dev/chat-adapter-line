@@ -1,0 +1,47 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791514825268,
+      "webhookEventId": "01M4F9NMHMQT699JN7654NTCFN",
+      "type": "message",
+      "replyToken": "00000000000000000000000000000000",
+      "source": {
+        "type": "user",
+        "userId": "Udeadbeefdeadbeefdeadbeefdeadbeef"
+      },
+      "message": {
+        "id": "100001",
+        "type": "text",
+        "quoteToken": "qG8L9wPkwCX...",
+        "text": "Hello, world"
+      }
+    },
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791514825268,
+      "webhookEventId": "01M4F9NMHMCS6JZHZM5Y7MX4HK",
+      "type": "message",
+      "replyToken": "ffffffffffffffffffffffffffffffff",
+      "source": {
+        "type": "user",
+        "userId": "Udeadbeefdeadbeefdeadbeefdeadbeef"
+      },
+      "message": {
+        "id": "100002",
+        "type": "sticker",
+        "quoteToken": "q5eRWsXBYRe...",
+        "packageId": "1",
+        "stickerId": "1",
+        "stickerResourceType": "STATIC"
+      }
+    }
+  ]
+}

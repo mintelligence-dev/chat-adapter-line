@@ -1,0 +1,30 @@
+{
+  "destination": "U4af4980629e6c8f3e2b1e5b7f3e6a111",
+  "events": [
+    {
+      "deliveryContext": {
+        "isRedelivery": false
+      },
+      "mode": "active",
+      "timestamp": 1791512391993,
+      "webhookEventId": "01M4F7BC9SSFQ24RKKEPDEMREZ",
+      "type": "memberLeft",
+      "source": {
+        "type": "group",
+        "groupId": "Ca56f94637cc4347f13c68ea2f1b1b111"
+      },
+      "left": {
+        "members": [
+          {
+            "type": "user",
+            "userId": "U3c8f1b2a9d4e6f708192a3b4c5d6e7f8"
+          },
+          {
+            "type": "user",
+            "userId": "U5d2e9a7c4b1f8e3d6a0c9b8e7f6a5d4c"
+          }
+        ]
+      }
+    }
+  ]
+}
