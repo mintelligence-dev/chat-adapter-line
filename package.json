@@ -31,22 +31,22 @@
     "prepare": "npm run build"
   },
   "dependencies": {
-    "@chat-adapter/shared": "^4.41.1"
+    "@chat-adapter/shared": "^4.45.0"
   },
   "peerDependencies": {
     "chat": ">=4.41.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@chat-adapter/state-memory": "^4.41.1",
-    "@chat-adapter/tests": "^4.41.1",
-    "@types/node": "^22.10.2",
-    "@vitest/coverage-v8": "^4.1.11",
-    "chat": "^4.41.1",
-    "tsup": "^8.3.5",
+    "@biomejs/biome": "~2.5.15",
+    "@chat-adapter/state-memory": "^4.45.0",
+    "@chat-adapter/tests": "^4.45.0",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
+    "chat": "^4.45.0",
+    "tsup": "^9.0.0",
     "typescript": "^5.7.2",
-    "ultracite": "^7.2.4",
-    "vitest": "^4.0.18"
+    "ultracite": "~7.2.4",
+    "vitest": "^5.1.2"
   },
   "repository": {
     "type": "git",
