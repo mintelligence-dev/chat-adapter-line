@@ -45,7 +45,7 @@
     "chat": "^4.41.1",
     "tsup": "^8.3.5",
     "typescript": "^5.7.2",
-    "ultracite": "^7.2.4",
+    "ultracite": "^8.3.1",
     "vitest": "^4.0.18"
   },
   "repository": {
