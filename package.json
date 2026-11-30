@@ -4,7 +4,7 @@
   "description": "LINE adapter for Chat SDK — every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media, quote replies, and read receipts",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "main": "./dist/index.js",
   "module": "./dist/index.js",

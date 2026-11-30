@@ -7,7 +7,7 @@
 [![Chat SDK](https://img.shields.io/badge/Chat%20SDK-%E2%89%A54.41-black?logo=vercel)](https://chat-sdk.dev)
 [![LINE](https://img.shields.io/badge/LINE-Messaging%20API-06C755?logo=line&logoColor=white)](https://developers.line.biz/en/docs/messaging-api/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -41,7 +41,7 @@
 
 ### ติดตั้ง
 
-ต้องใช้ **Node.js 20 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป · ยังไม่ได้ publish ขึ้น npm ระหว่างนี้ติดตั้งได้ 2 ทาง:
+ต้องใช้ **Node.js 22 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป · ยังไม่ได้ publish ขึ้น npm ระหว่างนี้ติดตั้งได้ 2 ทาง:
 
 ```bash
 # จาก GitHub: script prepare จะ build ให้ตอนติดตั้ง
@@ -301,7 +301,7 @@ fixtures/webhooks/  webhook ตัวอย่างของ LINE ครบท�
 
 ### Installing
 
-Requires **Node.js 20+** and `chat` 4.41+. Not published to npm yet; until then, install it one of two ways:
+Requires **Node.js 22+** and `chat` 4.41+. Not published to npm yet; until then, install it one of two ways:
 
 ```bash
 # From GitHub; the prepare script builds on install

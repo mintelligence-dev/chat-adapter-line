@@ -1,5 +1,9 @@
 # @m-intelligence/chat-adapter-line
 
+## Unreleased
+
+- Require Node.js 22 or newer. Node 20 reached end of life in April 2026, and its `Intl.Segmenter` breaks Thai words several hundred times slower than Node 22 and later, so splitting a long text could take seconds.
+
 ## 0.2.0
 
 ### Minor Changes
