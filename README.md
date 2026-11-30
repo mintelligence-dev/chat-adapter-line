@@ -3,6 +3,8 @@
 > ตัวเชื่อม LINE Messaging API เข้ากับ Vercel Chat SDK ให้บอทที่เขียนด้วย Chat SDK หรือ eve คุยใน LINE ได้  
 > The LINE adapter for Vercel Chat SDK: lets a bot built with Chat SDK or eve talk on LINE.
 
+[![npm](https://img.shields.io/npm/v/@m-intelligence/chat-adapter-line?logo=npm)](https://www.npmjs.com/package/@m-intelligence/chat-adapter-line)
+[![CI](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml/badge.svg)](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Chat SDK](https://img.shields.io/badge/Chat%20SDK-%E2%89%A54.41-black?logo=vercel)](https://chat-sdk.dev)
 [![LINE](https://img.shields.io/badge/LINE-Messaging%20API-06C755?logo=line&logoColor=white)](https://developers.line.biz/en/docs/messaging-api/)
@@ -41,16 +43,13 @@
 
 ### ติดตั้ง
 
-ต้องใช้ **Node.js 22 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป · ยังไม่ได้ publish ขึ้น npm ระหว่างนี้ติดตั้งได้ 2 ทาง:
+ต้องใช้ **Node.js 22 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป
 
 ```bash
-# จาก GitHub: script prepare จะ build ให้ตอนติดตั้ง
-npm i github:mintelligence-dev/chat-adapter-line chat
-
-# หรือแพ็กเป็นไฟล์ .tgz แล้วเก็บไว้ในโปรเจกต์ (แบบที่ eve-line-agent ใช้ใน vendor/)
-npm pack                                   # ได้ m-intelligence-chat-adapter-line-0.2.0.tgz
-npm i ./m-intelligence-chat-adapter-line-0.2.0.tgz chat
+npm i @m-intelligence/chat-adapter-line chat
 ```
+
+ถ้าต้องการโค้ดล่าสุดที่ยังไม่ออก release ให้ติดตั้งจาก GitHub (script prepare จะ build ให้ตอนติดตั้ง): `npm i github:mintelligence-dev/chat-adapter-line chat`
 
 ### เริ่มใช้งาน
 
@@ -301,16 +300,13 @@ fixtures/webhooks/  webhook ตัวอย่างของ LINE ครบท�
 
 ### Installing
 
-Requires **Node.js 22+** and `chat` 4.41+. Not published to npm yet; until then, install it one of two ways:
+Requires **Node.js 22+** and `chat` 4.41+.
 
 ```bash
-# From GitHub; the prepare script builds on install
-npm i github:mintelligence-dev/chat-adapter-line chat
-
-# Or pack a .tgz and keep it in your project (as eve-line-agent does in vendor/)
-npm pack                                   # gives m-intelligence-chat-adapter-line-0.2.0.tgz
-npm i ./m-intelligence-chat-adapter-line-0.2.0.tgz chat
+npm i @m-intelligence/chat-adapter-line chat
 ```
+
+For unreleased changes on `main`, install from GitHub instead (the prepare script builds on install): `npm i github:mintelligence-dev/chat-adapter-line chat`
 
 ### Usage
 
