@@ -1,0 +1,18 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { patterns: ['*'] }
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: weekly }
+    open-pull-requests-limit: 5
+    groups:
+      # Minor and patch bumps arrive as one pull request; a major gets its own.
+      dependencies: { patterns: ['*'], update-types: [minor, patch] }
+    ignore:
+      # The package supports Node 20 and newer, so its types stay on the oldest supported major.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
