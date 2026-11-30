@@ -2,8 +2,9 @@ import { createHmac } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import { computeSignature, verifySignature } from "../signature";
 
-const SECRET = "REMOVED_CHANNEL_SECRET";
-const BODY = '{"destination":"U8e742f61d673b39c7fff3cecb7536ef0","events":[]}';
+// Made-up values: any secret and body work, the test only checks the HMAC.
+const SECRET = "0123456789abcdef0123456789abcdef";
+const BODY = '{"destination":"U00000000000000000000000000000000","events":[]}';
 
 describe("computeSignature", () => {
   it("matches an independently computed HMAC-SHA256 digest", () => {

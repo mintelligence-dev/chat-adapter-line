@@ -138,7 +138,7 @@ no `groupId`, which must be skipped rather than crash the batch).
 ```json
 {
   "userId": "U80696558e1aa831182e6f5fa1b1b1111",
-  "displayName": "Nattawut",
+  "displayName": "Sample User",
   "pictureUrl": "https://profile.line-scdn.net/placeholder",
   "language": "th"
 }
