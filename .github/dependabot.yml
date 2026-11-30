@@ -16,3 +16,12 @@ updates:
       # The package supports Node 20 and newer, so its types stay on the oldest supported major.
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # tsup builds the type declarations through the TypeScript JS API, which TypeScript 7 no longer ships.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      # Newer Ultracite presets (7.3+, 8.x with Biome 2.6) enable rules that flag about 250 places in src/.
+      # Move them up together in their own pull request.
+      - dependency-name: ultracite
+        versions: ['>=7.3.0']
+      - dependency-name: '@biomejs/biome'
+        versions: ['>=2.6.0']
