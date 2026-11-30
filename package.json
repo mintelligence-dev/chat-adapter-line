@@ -50,11 +50,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NattawutTanthai/chat-adapter-line.git"
+    "url": "git+https://github.com/mintelligence-dev/chat-adapter-line.git"
   },
-  "homepage": "https://github.com/NattawutTanthai/chat-adapter-line#readme",
+  "homepage": "https://github.com/mintelligence-dev/chat-adapter-line#readme",
   "bugs": {
-    "url": "https://github.com/NattawutTanthai/chat-adapter-line/issues"
+    "url": "https://github.com/mintelligence-dev/chat-adapter-line/issues"
   },
   "publishConfig": {
     "access": "public"
@@ -74,5 +74,6 @@
     "flex-message",
     "ai-sdk"
   ],
+  "author": "M Intelligence",
   "license": "MIT"
 }

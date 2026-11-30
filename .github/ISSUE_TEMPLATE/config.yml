@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/mintelligence-dev/chat-adapter-line/security/advisories/new
+    about: Report a vulnerability privately, not as a public issue
+  - name: Chat SDK documentation
+    url: https://chat-sdk.dev
+    about: Questions about Chat SDK itself (threads, cards, state adapters) are answered there

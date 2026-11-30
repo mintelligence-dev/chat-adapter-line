@@ -1,0 +1,40 @@
+name: Bug report
+description: Something does not work as the README says. English or Thai is fine.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Use made-up data.** Do not paste real user IDs, channel secrets, access tokens or messages."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Receiving webhooks (events, signatures, redelivery)
+        - Sending messages (reply, push, Flex, Markdown, media)
+        - Postbacks and actions
+        - Docs
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: The smallest webhook body or handler code that shows the problem, with made-up data.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versions
+      description: Adapter version, chat version, Node version, state adapter
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
