@@ -17,7 +17,7 @@ Thanks for helping. Issues and pull requests are welcome in English or Thai.
 
 ## Set up
 
-Needs Node 20 or newer.
+Needs Node 22 or newer.
 
 ```bash
 git clone https://github.com/mintelligence-dev/chat-adapter-line.git
