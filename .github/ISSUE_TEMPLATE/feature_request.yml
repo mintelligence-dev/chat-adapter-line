@@ -1,0 +1,20 @@
+name: Feature request
+description: Something the adapter should do. English or Thai is fine.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The LINE feature or event you need, and what your bot should do with it.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: input
+    id: docs
+    attributes:
+      label: LINE documentation
+      description: A link to the Messaging API page for the feature, if there is one.

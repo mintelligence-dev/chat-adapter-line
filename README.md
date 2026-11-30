@@ -7,7 +7,7 @@
 [![Chat SDK](https://img.shields.io/badge/Chat%20SDK-%E2%89%A54.41-black?logo=vercel)](https://chat-sdk.dev)
 [![LINE](https://img.shields.io/badge/LINE-Messaging%20API-06C755?logo=line&logoColor=white)](https://developers.line.biz/en/docs/messaging-api/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A520-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
@@ -41,11 +41,11 @@
 
 ### ติดตั้ง
 
-ต้องใช้ **Node.js 20 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป · ยังไม่ได้ publish ขึ้น npm ติดตั้งได้ 2 ทาง:
+ต้องใช้ **Node.js 22 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป · ยังไม่ได้ publish ขึ้น npm ระหว่างนี้ติดตั้งได้ 2 ทาง:
 
 ```bash
-# จาก repo นี้ (ต้องมีสิทธิ์เข้า repo) script prepare จะ build ให้ตอนติดตั้ง
-npm i github:mintelligence-dev/adapter-line chat
+# จาก GitHub: script prepare จะ build ให้ตอนติดตั้ง
+npm i github:mintelligence-dev/chat-adapter-line chat
 
 # หรือแพ็กเป็นไฟล์ .tgz แล้วเก็บไว้ในโปรเจกต์ (แบบที่ eve-line-agent ใช้ใน vendor/)
 npm pack                                   # ได้ m-intelligence-chat-adapter-line-0.2.0.tgz
@@ -266,11 +266,11 @@ fixtures/webhooks/  webhook ตัวอย่างของ LINE ครบท�
 
 ### ร่วมพัฒนา
 
-ยินดีรับ issue และ pull request ก่อนส่ง PR ให้รัน `npm test`, `npm run check` และ `npm run typecheck` ให้ผ่าน ถ้าเพิ่ม event ใหม่ ให้เพิ่ม fixture ใน `fixtures/webhooks/` บันทึกใน `sample-messages.md` และเพิ่มเทสต์ใน `src/tests/replay.test.ts` · ห้าม commit token หรือ secret
+ยินดีรับ issue และ pull request ก่อนส่ง PR ให้รัน `npm test`, `npm run check` และ `npm run typecheck` ให้ผ่าน ถ้าเพิ่ม event ใหม่ ให้เพิ่ม fixture ใน `fixtures/webhooks/` บันทึกใน `sample-messages.md` และเพิ่มเทสต์ใน `src/tests/replay.test.ts` · ห้าม commit token หรือ secret · กติกาทั้งหมดอยู่ใน [CONTRIBUTING.md](CONTRIBUTING.md) และแจ้งช่องโหว่แบบส่วนตัวได้ตาม [SECURITY.md](SECURITY.md)
 
 ### สัญญาอนุญาต
 
-เผยแพร่ภายใต้ [MIT License](LICENSE) © 2026 Nattawut Tanthai  
+เผยแพร่ภายใต้ [MIT License](LICENSE) © 2026 M Intelligence · เขียนโดย [Nattawut Tanthai](https://github.com/NattawutTanthai)  
 นำไปใช้ แก้ไข และใช้เชิงพาณิชย์ได้ โดยต้องคงข้อความลิขสิทธิ์และสัญญาอนุญาตไว้ในสำเนาทุกชุด ซอฟต์แวร์นี้ให้ "ตามสภาพ" ไม่มีการรับประกันใดๆ
 
 ---
@@ -301,11 +301,11 @@ fixtures/webhooks/  webhook ตัวอย่างของ LINE ครบท�
 
 ### Installing
 
-Requires **Node.js 20+** and `chat` 4.41+. Not published to npm yet; install it one of two ways:
+Requires **Node.js 22+** and `chat` 4.41+. Not published to npm yet; until then, install it one of two ways:
 
 ```bash
-# From this repo (needs access to it); the prepare script builds on install
-npm i github:mintelligence-dev/adapter-line chat
+# From GitHub; the prepare script builds on install
+npm i github:mintelligence-dev/chat-adapter-line chat
 
 # Or pack a .tgz and keep it in your project (as eve-line-agent does in vendor/)
 npm pack                                   # gives m-intelligence-chat-adapter-line-0.2.0.tgz
@@ -526,8 +526,8 @@ Conventions are in [AGENTS.md](AGENTS.md) and the release history in [CHANGELOG.
 
 ### Contributing
 
-Issues and pull requests are welcome. Make sure `npm test`, `npm run check` and `npm run typecheck` pass before opening a PR. A new event needs a fixture in `fixtures/webhooks/`, a row in `sample-messages.md`, and a test in `src/tests/replay.test.ts`. Never commit tokens or secrets.
+Issues and pull requests are welcome. Make sure `npm test`, `npm run check` and `npm run typecheck` pass before opening a PR. A new event needs a fixture in `fixtures/webhooks/`, a row in `sample-messages.md`, and a test in `src/tests/replay.test.ts`. Never commit tokens or secrets. See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules, the [Code of Conduct](CODE_OF_CONDUCT.md), and [SECURITY.md](SECURITY.md) to report a vulnerability privately.
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright © 2026 Nattawut Tanthai.
+Released under the [MIT License](LICENSE). Copyright © 2026 M Intelligence. Written by [Nattawut Tanthai](https://github.com/NattawutTanthai).
