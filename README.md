@@ -13,7 +13,7 @@
 
 [ภาษาไทย](#ภาษาไทย) · [English](#english)
 
-> เป็นไลบรารี ไม่ใช่แอป จึงไม่มีปุ่ม Deploy ดูตัวอย่างบอทที่ใช้งานจริงได้ที่ [eve-line-agent](https://github.com/mintelligence-dev/eve-line-agent) · A library, not an app, so there is no Deploy button; [eve-line-agent](https://github.com/mintelligence-dev/eve-line-agent) is a bot built on it.
+> เป็นไลบรารี ไม่ใช่แอป จึงไม่มีปุ่ม Deploy ดูตัวอย่างบอทที่ใช้งานจริงได้ที่ [eve-line-sales-extension](https://github.com/mintelligence-dev/eve-line-sales-extension) (บอทขายของ M Intelligence ที่ทำเป็น eve extension) · A library, not an app, so there is no Deploy button; [eve-line-sales-extension](https://github.com/mintelligence-dev/eve-line-sales-extension) is a bot built on it, packaged as an eve extension.
 
 ---
 
