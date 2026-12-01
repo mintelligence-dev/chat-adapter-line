@@ -76,5 +76,8 @@
     "ai-sdk"
   ],
   "author": "M Intelligence",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "minimatch": "^11.0.5"
+  }
 }
