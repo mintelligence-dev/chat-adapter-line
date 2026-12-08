@@ -1,7 +1,7 @@
 ---
 title: LINE (M Intelligence)
 description: LINE Messaging API adapter for Chat SDK with every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media in both directions, quote replies, and read receipts.
-packageName: "@m-intelligence/chat-adapter-line"
+packageName: "@mintelligence/chat-adapter-line"
 slug: m-intelligence-line
 type: platform
 tagline: Production LINE adapter for Chat SDK — reply-token-first delivery that survives serverless, Flex rendering for cards and AI answers, and every LINE event mapped to Chat SDK hooks.
@@ -68,14 +68,14 @@ features:
 
 ## Install
 
-<PackageInstall package="@m-intelligence/chat-adapter-line chat @chat-adapter/state-redis" />
+<PackageInstall package="@mintelligence/chat-adapter-line chat @chat-adapter/state-redis" />
 
 ## Quick start
 
 ```typescript title="lib/bot.ts" lineNumbers
 import { Chat } from "chat";
 import { createRedisState } from "@chat-adapter/state-redis";
-import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+import { createLineAdapter } from "@mintelligence/chat-adapter-line";
 
 export const bot = new Chat({
   userName: "mybot",

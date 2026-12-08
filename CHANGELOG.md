@@ -1,4 +1,8 @@
-# @m-intelligence/chat-adapter-line
+# @mintelligence/chat-adapter-line
+
+## Unreleased
+
+The package moves to M Intelligence's npm scope: `@m-intelligence/chat-adapter-line` is now `@mintelligence/chat-adapter-line`. The first release under the new name is 0.3.0, the same code as `@m-intelligence/chat-adapter-line` 0.3.0. The old package stays on npm, deprecated, with a pointer to the new name. To move, replace the package name in `package.json` and in your imports; nothing else changes.
 
 ## 0.3.0
 

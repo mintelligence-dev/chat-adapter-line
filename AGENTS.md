@@ -1,4 +1,4 @@
-# AGENTS.md — `@m-intelligence/chat-adapter-line`
+# AGENTS.md — `@mintelligence/chat-adapter-line`
 
 Guidance for coding agents working in this repository.
 

@@ -183,7 +183,9 @@ const DEFAULT_STICKER_RESOURCE_TYPE = "STATIC";
 
 /**
  * Marks {@link LineMessage} instances on the prototype. A registered symbol,
- * so instances from another copy of this package are recognized too.
+ * so instances from another copy of this package are recognized too. The key
+ * keeps the package's former name (`@m-intelligence/...`) so instances from
+ * releases published under that name are recognized as well.
  */
 const LINE_MESSAGE_BRAND = Symbol.for(
   "@m-intelligence/chat-adapter-line.LineMessage"

@@ -1,14 +1,16 @@
-# @m-intelligence/chat-adapter-line
+# @mintelligence/chat-adapter-line
 
 > ตัวเชื่อม LINE Messaging API เข้ากับ Vercel Chat SDK ให้บอทที่เขียนด้วย Chat SDK หรือ eve คุยใน LINE ได้
 
-[![npm](https://img.shields.io/npm/v/@m-intelligence/chat-adapter-line?logo=npm)](https://www.npmjs.com/package/@m-intelligence/chat-adapter-line)
+[![npm](https://img.shields.io/npm/v/@mintelligence/chat-adapter-line?logo=npm)](https://www.npmjs.com/package/@mintelligence/chat-adapter-line)
 [![CI](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml/badge.svg)](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Chat SDK](https://img.shields.io/badge/Chat%20SDK-%E2%89%A54.41-black?logo=vercel)](https://chat-sdk.dev)
 [![LINE](https://img.shields.io/badge/LINE-Messaging%20API-06C755?logo=line&logoColor=white)](https://developers.line.biz/en/docs/messaging-api/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
+
+> เปลี่ยนชื่อแล้ว: เดิมแพ็กเกจนี้ชื่อ `@m-intelligence/chat-adapter-line` ดู[บันทึกการเปลี่ยนแปลง](CHANGELOG.md)
 
 [English](README.md) · **ภาษาไทย**
 
@@ -41,7 +43,7 @@
 ต้องใช้ **Node.js 22 ขึ้นไป** และ `chat` เวอร์ชัน 4.41 ขึ้นไป
 
 ```bash
-npm i @m-intelligence/chat-adapter-line chat
+npm i @mintelligence/chat-adapter-line chat
 ```
 
 ถ้าต้องการโค้ดล่าสุดที่ยังไม่ออก release ให้ติดตั้งจาก GitHub (script prepare จะ build ให้ตอนติดตั้ง): `npm i github:mintelligence-dev/chat-adapter-line chat`
@@ -53,7 +55,7 @@ npm i @m-intelligence/chat-adapter-line chat
 ```typescript
 import { Chat } from "chat";
 import { createRedisState } from "@chat-adapter/state-redis";
-import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+import { createLineAdapter } from "@mintelligence/chat-adapter-line";
 
 export const bot = new Chat({
   userName: "mybot",
@@ -81,7 +83,7 @@ export async function POST(request: Request): Promise<Response> {
 
 ```typescript title="agent/channels/line.ts"
 import { createRedisState } from "@chat-adapter/state-redis";
-import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+import { createLineAdapter } from "@mintelligence/chat-adapter-line";
 import { chatSdkChannel } from "eve/channels/chat-sdk";
 
 export const { bot, channel, send } = chatSdkChannel({
@@ -172,7 +174,7 @@ line.onLineEvent("join", async (event, { threadId }) => {
 ## ข้อความแบบ LINE การ์ด และ Markdown
 
 ```typescript
-import { lineLocation, linePostable, lineSticker } from "@m-intelligence/chat-adapter-line";
+import { lineLocation, linePostable, lineSticker } from "@mintelligence/chat-adapter-line";
 
 await thread.post(
   linePostable(

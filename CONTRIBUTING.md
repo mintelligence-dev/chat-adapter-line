@@ -50,7 +50,7 @@ npm run build
 
 ## Releases
 
-Maintainers publish `@m-intelligence/chat-adapter-line` to npm, then tag the commit `v<version>` and create a GitHub Release. Versions follow [Semantic Versioning](https://semver.org); while they are below 1.0, a minor version may change behaviour.
+Maintainers publish `@mintelligence/chat-adapter-line` to npm, then tag the commit `v<version>` and create a GitHub Release. Versions follow [Semantic Versioning](https://semver.org); while they are below 1.0, a minor version may change behaviour.
 
 ## Conduct
 
