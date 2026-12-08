@@ -1006,12 +1006,12 @@ function addLink(
   const labelContext: InlineContext = { ...context, inLink: true };
 
   if (uri && claimLink(context.links, { label, uri, url })) {
-    const linkStyle = { ...style, href: uri };
-    if (label === "") {
-      addRun(context.runs, displayUrl(url), linkStyle);
-    } else {
-      collectRuns(labelNodes, linkStyle, labelContext);
+    // A bare URL already shows on its button, which is the part that opens
+    // it; writing it in the text as well shows the same address twice.
+    if (label === "" || isBareUrl(label, url)) {
+      return;
     }
+    collectRuns(labelNodes, { ...style, href: uri }, labelContext);
     return;
   }
 

@@ -705,6 +705,26 @@ describe("markdownToFlex", () => {
       });
     });
 
+    it("shows a bare URL among text once, on its button", () => {
+      const block = renderBlock(
+        "แก้ไขรายการได้ที่ลิงก์นี้: https://thai-quotation-agent.vercel.app/q/BFdALds1YwSjQoega4axNw"
+      );
+      const text = first(ofType(block, "text"));
+      expect(textOf(text)).toBe("แก้ไขรายการได้ที่ลิงก์นี้: ");
+      expect(textOf(text)).not.toContain("https://");
+      const buttons = ofType(block, "button");
+      expect(buttons).toHaveLength(1);
+      expect(actionOf(first(buttons)).uri).toBe(
+        "https://thai-quotation-agent.vercel.app/q/BFdALds1YwSjQoega4axNw"
+      );
+    });
+
+    it("still writes a labelled link in the text and on its button", () => {
+      const block = renderBlock("Open [the draft](https://example.com/q/1) to edit it.");
+      expect(textOf(first(ofType(block, "text")))).toBe("Open the draft to edit it.");
+      expect(actionOf(first(ofType(block, "button"))).label).toBe("the draft");
+    });
+
     it("percent-encodes Thai URLs and shows them decoded", () => {
       const block = renderBlock("ดู https://example.com/บทความ/ภาษาไทย ครับ");
       const action = actionOf(first(ofType(block, "button")));
