@@ -720,8 +720,12 @@ describe("markdownToFlex", () => {
     });
 
     it("still writes a labelled link in the text and on its button", () => {
-      const block = renderBlock("Open [the draft](https://example.com/q/1) to edit it.");
-      expect(textOf(first(ofType(block, "text")))).toBe("Open the draft to edit it.");
+      const block = renderBlock(
+        "Open [the draft](https://example.com/q/1) to edit it."
+      );
+      expect(textOf(first(ofType(block, "text")))).toBe(
+        "Open the draft to edit it."
+      );
       expect(actionOf(first(ofType(block, "button"))).label).toBe("the draft");
     });
 
