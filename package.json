@@ -1,6 +1,6 @@
 {
   "name": "@mintelligence/chat-adapter-line",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "LINE adapter for Chat SDK — every webhook event, state-backed reply tokens, idempotent pushes, Flex cards and rich Markdown, native LINE messages, media, quote replies, and read receipts",
   "type": "module",
   "engines": {

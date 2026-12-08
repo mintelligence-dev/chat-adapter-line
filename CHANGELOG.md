@@ -1,6 +1,10 @@
 # @mintelligence/chat-adapter-line
 
-## Unreleased
+## 0.3.1
+
+- A bare URL inside text (for example `Edit it here: https://…`) is shown once, on its button, instead of both in the text and on the button. A link with its own label still reads in the text and labels its button. A URL alone on its line is unchanged: it is the tappable text.
+
+## 0.3.0 under the new name
 
 The package moves to M Intelligence's npm scope: `@m-intelligence/chat-adapter-line` is now `@mintelligence/chat-adapter-line`. The first release under the new name is 0.3.0, the same code as `@m-intelligence/chat-adapter-line` 0.3.0. The old package stays on npm, deprecated, with a pointer to the new name. To move, replace the package name in `package.json` and in your imports; nothing else changes.
 
