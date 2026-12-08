@@ -1,14 +1,16 @@
-# @m-intelligence/chat-adapter-line
+# @mintelligence/chat-adapter-line
 
 > The LINE adapter for Vercel Chat SDK: lets a bot built with Chat SDK or eve talk on LINE.
 
-[![npm](https://img.shields.io/npm/v/@m-intelligence/chat-adapter-line?logo=npm)](https://www.npmjs.com/package/@m-intelligence/chat-adapter-line)
+[![npm](https://img.shields.io/npm/v/@mintelligence/chat-adapter-line?logo=npm)](https://www.npmjs.com/package/@mintelligence/chat-adapter-line)
 [![CI](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml/badge.svg)](https://github.com/mintelligence-dev/chat-adapter-line/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Chat SDK](https://img.shields.io/badge/Chat%20SDK-%E2%89%A54.41-black?logo=vercel)](https://chat-sdk.dev)
 [![LINE](https://img.shields.io/badge/LINE-Messaging%20API-06C755?logo=line&logoColor=white)](https://developers.line.biz/en/docs/messaging-api/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A522-5FA04E?logo=node.js&logoColor=white)](https://nodejs.org)
+
+> Renamed: this package was `@m-intelligence/chat-adapter-line`. See the [changelog](CHANGELOG.md).
 
 **English** · [ภาษาไทย](README.th.md)
 
@@ -41,7 +43,7 @@
 Requires **Node.js 22+** and `chat` 4.41+.
 
 ```bash
-npm i @m-intelligence/chat-adapter-line chat
+npm i @mintelligence/chat-adapter-line chat
 ```
 
 For unreleased changes on `main`, install from GitHub instead (the prepare script builds on install): `npm i github:mintelligence-dev/chat-adapter-line chat`
@@ -53,7 +55,7 @@ For unreleased changes on `main`, install from GitHub instead (the prepare scrip
 ```typescript
 import { Chat } from "chat";
 import { createRedisState } from "@chat-adapter/state-redis";
-import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+import { createLineAdapter } from "@mintelligence/chat-adapter-line";
 
 export const bot = new Chat({
   userName: "mybot",
@@ -81,7 +83,7 @@ export async function POST(request: Request): Promise<Response> {
 
 ```typescript title="agent/channels/line.ts"
 import { createRedisState } from "@chat-adapter/state-redis";
-import { createLineAdapter } from "@m-intelligence/chat-adapter-line";
+import { createLineAdapter } from "@mintelligence/chat-adapter-line";
 import { chatSdkChannel } from "eve/channels/chat-sdk";
 
 export const { bot, channel, send } = chatSdkChannel({
@@ -172,7 +174,7 @@ Inbound messages are `LineMessage` instances whose getters read LINE-native data
 ## Native messages, cards, and Markdown
 
 ```typescript
-import { lineLocation, linePostable, lineSticker } from "@m-intelligence/chat-adapter-line";
+import { lineLocation, linePostable, lineSticker } from "@mintelligence/chat-adapter-line";
 
 await thread.post(
   linePostable(
